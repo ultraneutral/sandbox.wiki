@@ -7,6 +7,7 @@
 ## Format
 
 The document is markdown in GFM (Github Flavored Markdown) style.
+
 File revisions are stored in Github repository to preserve history (and because devs are working anyway with it).
 
 Each entry consists of headline, an optional short description and an optional action item list.
@@ -33,6 +34,7 @@ Consists of itemized list (can use - [ ]) with action date, owner and descriptio
 ##### 2016-05-09 - Impediment - Add new time travel library (hgwells)
 
 Our current time travel API generates fluctuations in the sub space matrix which we must get rid off. [2016-05-01 hgwells]
+
 Research shows we have a problem in the flux compensator. [2016-05-07 hgwells]
 
 - [x] 2016-05-06 hgwells: Check if flux compensator causes the problem
